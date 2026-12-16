@@ -7,15 +7,21 @@ Hello World! I'm Fajarin Naufal Al Ghazir!
 Just call me Naufal :)
 ```
 ---
-An ambitious Information Systems student at Universitas Trunojoyo Madura
-with a deep passion for **Cyber Security** and network protection.
-I love learning how systems work, how they are breached, and how to defend them.
+An Information Systems student at Universitas Trunojoyo Madura interested in
+**Cybersecurity**, especially web security and responsible vulnerability disclosure.
+I enjoy exploring how applications work, identifying security issues, and learning
+how to make systems more secure.
 
 ---
 
 ### Tech Stack & Interests
-- **Focus:** Cyber Security | Network Security | Information Security
+- **Focus:** Cybersecurity | Web Security | Network Security | Information Security
 - **Learning:** Loving Her
+
+### Recognition
+- **White Hat Etam** — Certificate of Appreciation from Diskominfo Kutai Kartanegara.
+- **SumedangKab-CSIRT** — Recognized for responsible vulnerability disclosure.
+- **Detik.com** — Certificate of Appreciation for identifying a security vulnerability.
 
 ### Live Project
 - **Personal Portfolio Website:** [**fajarinnaufal.vercel.app**](https://fajarinnaufal.vercel.app)
