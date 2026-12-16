@@ -7,8 +7,9 @@ Hello World! I'm Fajarin Naufal Al Ghazir!
 Just call me Naufal :)
 ```
 ---
-An Information Systems student at Universitas Trunojoyo Madura with an interest in **Cybersecurity** and **Ethical Hacking**.
+An Information Systems student at Universitas Trunodjoyo Madura with an interest in **Cybersecurity** and **Ethical Hacking**.
 I enjoy exploring web application security, hunting for vulnerabilities, and reporting security issues through responsible disclosure. Always learning how systems work, how they can be compromised, and how to make them more secure.
+
 ---
 
 ### Tech Stack & Interests
