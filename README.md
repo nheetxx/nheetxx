@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://mini.moonlab.top/post/20231224-14/rule34.svg">
-</p>
 
 ```Python
 Hello World! I'm Fajarin Naufal Al Ghazir!
